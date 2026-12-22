@@ -1,5 +1,5 @@
 import React from "react";
-import { CircularProgress } from "@mui/material";
+import ShimmerMark from "components/loader/shimmerMark";
 import cls from "./button.module.scss";
 
 type ButtonType = "button" | "submit";
@@ -42,7 +42,7 @@ export default function PrimaryButton({
           <span className={cls.text}>{children}</span>
         </>
       ) : (
-        <CircularProgress size={22} />
+        <ShimmerMark />
       )}
     </button>
   );

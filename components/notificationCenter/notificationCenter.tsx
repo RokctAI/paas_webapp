@@ -7,7 +7,8 @@ import { useAuth } from "contexts/auth/auth.context";
 import CheckDoubleLineIcon from "remixicon-react/CheckDoubleLineIcon";
 import NotificationCenterItem from "components/notificationCenterItem/notificationCenterItem";
 import Loader from "components/loader/loader";
-import { CircularProgress, Skeleton } from "@mui/material";
+import { Skeleton } from "@mui/material";
+import ShimmerMark from "components/loader/shimmerMark";
 import {
   IUserPushNotification,
   IUserPushNotificationStats,
@@ -210,7 +211,7 @@ export default function NotificationCenter({ onClose }: Props) {
             {!isReadAllLoading && !isLoadingStatistics ? (
               <CheckDoubleLineIcon />
             ) : (
-              <CircularProgress size={24} />
+              <ShimmerMark />
             )}
             <span className={cls.text}>{t("mark.read")}</span>
           </button>
