@@ -18,7 +18,7 @@ import {
   updateUserCart,
 } from "redux/slices/userCart";
 import SecondaryButton from "components/button/secondaryButton";
-import { CircularProgress } from "@mui/material";
+import ShimmerMark from "components/loader/shimmerMark";
 import Loading from "components/loader/loading";
 import { useShop } from "contexts/shop/shop.context";
 import { selectCurrency } from "redux/slices/currency";
@@ -171,7 +171,7 @@ export default function GroupOrderCard({ handleClose }: Props) {
                   disabled={userLoading === item.uuid}
                 >
                   {userLoading === item.uuid ? (
-                    <CircularProgress size={20} />
+                    <ShimmerMark />
                   ) : (
                     <CloseFillIcon />
                   )}

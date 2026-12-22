@@ -13,7 +13,7 @@ import orderService from "services/order";
 import useDidUpdate from "hooks/useDidUpdate";
 import { useAuth } from "contexts/auth/auth.context";
 import { useRouter } from "next/router";
-import { CircularProgress } from "@mui/material";
+import ShimmerMark from "components/loader/shimmerMark";
 
 type Props = {
   formik: FormikProps<OrderFormValues>;
@@ -67,7 +67,7 @@ export default function Coupon({ formik, handleClose }: Props) {
           value={value}
           InputProps={{
             endAdornment: isLoading ? (
-              <CircularProgress size={22} />
+              <ShimmerMark />
             ) : isValid ? (
               <DoubleCheckIcon />
             ) : (
