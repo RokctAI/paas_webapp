@@ -15,8 +15,10 @@
 
 .pageLoading {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 20px;
+  overflow: hidden;
   position: fixed;
   top: 0;
   left: 0;
@@ -26,6 +28,12 @@
   z-index: 101;
   background-color: #fff;
   transition: all 0.2s;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
 }
 
 [data-theme="dark"] {
